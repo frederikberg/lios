@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 - The iOS app is built with Xcode 27.1, which App Store Connect requires for uploads from April
   2027.
+- The iOS package builds against swift-crypto 5.1.
 
 ## [0.3.0] - 2026-11-14
 
