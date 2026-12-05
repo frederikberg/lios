@@ -14,7 +14,7 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     # The official image carries the toolchain and its system dependencies.
-    container: swift:6.4.2-noble
+    container: swift:6.4.3-noble
     timeout-minutes: 30
     defaults:
       run:
