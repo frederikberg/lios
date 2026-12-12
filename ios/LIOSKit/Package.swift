@@ -19,7 +19,7 @@ let package = Package(
         .library(name: "LIOSKit", targets: ["LIOSKit"])
     ],
     dependencies: [
-        .package(url: "https://github.com/apple/swift-crypto.git", from: "5.1.2")
+        .package(url: "https://github.com/apple/swift-crypto.git", from: "5.2.0")
     ],
     targets: [
         .target(
